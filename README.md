@@ -11,5 +11,5 @@
  ![Image Alt](https://files.catbox.moe/010p0h.gif) ۪𓈒 ຼ ͜𓐇˚ִִ𓈒꒱
 𓎢𓎠𓎟𓎠𓎡
  
- ꒱ main ![Image Alt](https://files.catbox.moe/9ofaae.gif) [mrgatoou](github.com/mrgatoou) ཐི ྐ❤︎ ཋྀ [prns](https://en.pronouns.page/@Mimi-prettycure)
+ ꒱ main ![Image Alt](https://files.catbox.moe/9ofaae.gif) [mrgatoou](https://github.com/mrgatoou) ཐི ྐ❤︎ ཋྀ [prns](https://en.pronouns.page/@Mimi-prettycure)
 
